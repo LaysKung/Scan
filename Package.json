@@ -1,0 +1,12 @@
+{
+  "name": "redcyber-bot",
+  "version": "1.0.0",
+  "description": "Red Cyber Security Discord Bot",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.6.7"
+  }
+}
